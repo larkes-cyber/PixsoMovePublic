@@ -1,0 +1,303 @@
+[
+  {
+    "name": "CellBase",
+    "package": "ru.sber.nova.composecore.cell.base",
+    "pixsoName": "Cell - 01 Сell Base",
+    "parameters": [
+      {
+        "name": "titleText",
+        "type": "ru.sber.nova.composecore.utils.segment.Text",
+        "hasDefault": false,
+        "nullable": false,
+        "kdocDescription": "текст заголовка"
+      },
+      {
+        "name": "modifier",
+        "type": "androidx.compose.ui.Modifier",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "модифаер для позиционирования"
+      },
+      {
+        "name": "titleMaxLines",
+        "type": "kotlin.Int",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "максимальное количество строк в заголовке, по дефолту = 2"
+      },
+      {
+        "name": "subtitleText",
+        "type": "ru.sber.nova.composecore.utils.segment.Text",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "текст подзаголовка, по дефолту пустая строка"
+      },
+      {
+        "name": "subtitleMaxLines",
+        "type": "kotlin.Int",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "максимальное количество строк в подзаголовке, по дефолту = 2"
+      },
+      {
+        "name": "isSubtitleVisible",
+        "type": "kotlin.Boolean",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "видимость подзаголовка, по дефолту не видим"
+      },
+      {
+        "name": "statusText",
+        "type": "ru.sber.nova.composecore.utils.segment.Text",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "текст статуса, по дефолту пустая строка"
+      },
+      {
+        "name": "statusMaxLines",
+        "type": "kotlin.Int",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "максимальное количество строк в статусе, по дефолту = 2"
+      },
+      {
+        "name": "isStatusVisible",
+        "type": "kotlin.Boolean",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "видимость статуса, по дефолту не видим"
+      },
+      {
+        "name": "image",
+        "type": "ru.sber.nova.composecore.utils.segment.Imageable",
+        "hasDefault": true,
+        "nullable": true,
+        "kdocDescription": "икнока"
+      },
+      {
+        "name": "isIconVisible",
+        "type": "kotlin.Boolean",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "видимость иконки"
+      },
+      {
+        "name": "isDividerVisible",
+        "type": "kotlin.Boolean",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "видимость дивайдера"
+      },
+      {
+        "name": "isEnabled",
+        "type": "kotlin.Boolean",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "доступность филда"
+      },
+      {
+        "name": "onClick",
+        "type": "kotlin.Function0",
+        "hasDefault": true,
+        "nullable": true,
+        "kdocDescription": "клик-лиснер"
+      },
+      {
+        "name": "shimmerType",
+        "type": "ru.sber.nova.composecore.shimmer.ShimmerType",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "[ShimmerType]"
+      },
+      {
+        "name": "isChevronVisible",
+        "type": "kotlin.Boolean",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "видимость шеврона"
+      }
+    ]
+  },
+  {
+    "name": "SectionHeaderBase",
+    "package": "ru.sber.nova.composecore.sectionheader.base",
+    "pixsoName": "SectionHeader - 01 Base",
+    "parameters": [
+      {
+        "name": "titleText",
+        "type": "ru.sber.nova.composecore.utils.segment.Text",
+        "hasDefault": false,
+        "nullable": false,
+        "kdocDescription": "текст заголовка"
+      },
+      {
+        "name": "modifier",
+        "type": "androidx.compose.ui.Modifier",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "модифаер для позиционирования"
+      },
+      {
+        "name": "titleMaxLines",
+        "type": "kotlin.Int",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "максимальное количество строк в заголовке"
+      },
+      {
+        "name": "subtitleText",
+        "type": "ru.sber.nova.composecore.utils.segment.Text",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "текст подзаголовка"
+      },
+      {
+        "name": "isSubtitleVisible",
+        "type": "kotlin.Boolean",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "видимость подзаголовка"
+      },
+      {
+        "name": "subtitleMaxLines",
+        "type": "kotlin.Int",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "максимальное количество строк в сабтайтле"
+      },
+      {
+        "name": "style",
+        "type": "ru.sber.nova.composecore.sectionheader.base.SectionHeaderBaseStyle",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "вид хедера, см подробнее [SectionHeaderBaseStyle]"
+      },
+      {
+        "name": "shimmerType",
+        "type": "ru.sber.nova.composecore.shimmer.ShimmerType",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "[ShimmerType]"
+      }
+    ]
+  },
+  {
+    "name": "AppBarBase",
+    "package": "ru.sber.nova.composecore.appbar.base",
+    "pixsoName": "AppBar - 01 Base",
+    "parameters": [
+      {
+        "name": "onNavigationClick",
+        "type": "kotlin.Function0",
+        "hasDefault": false,
+        "nullable": false,
+        "kdocDescription": "обработчик события навигации"
+      },
+      {
+        "name": "style",
+        "type": "ru.sber.nova.composecore.appbar.AppBarStyleType",
+        "hasDefault": false,
+        "nullable": false,
+        "kdocDescription": "[AppBarStyleType]"
+      },
+      {
+        "name": "modifier",
+        "type": "androidx.compose.ui.Modifier",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "[Modifier]"
+      },
+      {
+        "name": "navIcon",
+        "type": "ru.sber.nova.composecore.appbar.AppBarNavigationIcon",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "тип кнопки навигации"
+      },
+      {
+        "name": "title",
+        "type": "ru.sber.nova.composecore.utils.segment.Textable",
+        "hasDefault": true,
+        "nullable": true,
+        "kdocDescription": "основной тескт"
+      },
+      {
+        "name": "subtitle",
+        "type": "ru.sber.nova.composecore.utils.segment.Textable",
+        "hasDefault": true,
+        "nullable": true,
+        "kdocDescription": "подтекст"
+      },
+      {
+        "name": "titleAnimation",
+        "type": "ru.sber.nova.composecore.appbar.base.TitleAnimation",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "анимация которую нужно проиграть при смене заголовка"
+      },
+      {
+        "name": "avatarImage",
+        "type": "ru.sber.nova.composecore.utils.segment.Image",
+        "hasDefault": true,
+        "nullable": true,
+        "kdocDescription": "икнока аватара"
+      },
+      {
+        "name": "avatarText",
+        "type": "ru.sber.nova.composecore.utils.segment.Text",
+        "hasDefault": true,
+        "nullable": true,
+        "kdocDescription": "две буквы на аватаре"
+      },
+      {
+        "name": "isAvatarVisible",
+        "type": "kotlin.Boolean",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "видимость аватара"
+      },
+      {
+        "name": "avatarOnClick",
+        "type": "kotlin.Function0",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "действие при клике на аватар"
+      },
+      {
+        "name": "actions",
+        "type": "kotlinx.collections.immutable.ImmutableSet",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "элементы меню"
+      },
+      {
+        "name": "onActionsItemClick",
+        "type": "kotlin.Function1",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "действие при клике на actions"
+      },
+      {
+        "name": "shimmerType",
+        "type": "ru.sber.nova.composecore.shimmer.ShimmerType",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "тип шиммера"
+      },
+      {
+        "name": "scrollBehavior",
+        "type": "androidx.compose.material3.TopAppBarScrollBehavior",
+        "hasDefault": true,
+        "nullable": true,
+        "kdocDescription": "поведение аппбара при скролле"
+      },
+      {
+        "name": "isNeedElevation",
+        "type": "kotlin.Boolean",
+        "hasDefault": true,
+        "nullable": false,
+        "kdocDescription": "нужна ли тень дивайдер. Зависит от [scrollBehavior], если он null - статична"
+      }
+    ]
+  }
+]

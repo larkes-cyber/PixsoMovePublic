@@ -1,0 +1,16 @@
+ktor:
+    application:
+        modules:
+            - com.larkes.pixsomove.ApplicationKt.module
+    deployment:
+        port: 8080
+
+app:
+    llm:
+        name: $LLM_NAME
+        base_url: $LLM_URL
+        client_secret: $CLIENT_SECRET
+    gigachat:
+        enabled: $GIGA_CHAT_ENABLED
+        auth_scope: GIGACHAT_API_PERS
+        auth_url: https://ngw.devices.sberbank.ru:9443/api/v2
